@@ -1,0 +1,60 @@
+
+<?php include 'includes/header.php'; ?>
+
+<section class="page-hero">
+    <div class="container">
+        <span class="small-tag">GET IN TOUCH</span>
+        <h1>Contact <span>Me</span></h1>
+        <p>Have an idea? Let's discuss your project.</p>
+    </div>
+</section>
+
+<section class="contact-section section">
+    <div class="container contact-grid">
+
+        <div class="contact-info">
+            <h2>Let's Talk About Your <span>Project.</span></h2>
+
+            <p>
+                Feel free to contact me for projects,
+                collaborations or any questions.
+            </p>
+
+            <div class="contact-item">
+                <i class="fa-solid fa-envelope"></i>
+                <div>
+                    <h4>Email</h4>
+                    <p>your-email@example.com</p>
+                </div>
+            </div>
+
+            <div class="contact-item">
+                <i class="fa-solid fa-location-dot"></i>
+                <div>
+                    <h4>Location</h4>
+                    <p>Karachi, Pakistan</p>
+                </div>
+            </div>
+
+        </div>
+
+        <form class="contact-form" action="mailto:your-email@example.com" method="post" enctype="text/plain">
+
+            <input type="text" name="name" placeholder="Your Name" required>
+
+            <input type="email" name="email" placeholder="Your Email" required>
+
+            <input type="text" name="subject" placeholder="Subject">
+
+            <textarea name="message" rows="6" placeholder="Your Message" required></textarea>
+
+            <button type="submit" class="btn-primary">
+                Send Message <i class="fa-solid fa-paper-plane"></i>
+            </button>
+
+        </form>
+
+    </div>
+</section>
+
+<?php include 'includes/footer.php'; ?>
